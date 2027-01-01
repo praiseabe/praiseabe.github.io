@@ -1,1 +1,1 @@
-CONTACT_EMAIL = "TYPE YOUR EMAIL HERE";
+CONTACT_EMAIL = "praise.abraham99@gmail.com";
