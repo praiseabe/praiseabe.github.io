@@ -57,6 +57,9 @@ h1{font-size:clamp(3.6rem,9.55vw,11.5rem);font-weight:650;letter-spacing:-.038em
 @keyframes run{from{transform:translateX(-100%)}to{transform:translateX(500%)}}
 @keyframes lit{0%,100%{color:var(--mist)}8%,16%{color:#fff}28%{color:var(--mist)}}
 
+/* shorter first view */
+@media (min-width:821px){.hero{min-height:62svh}.say{padding-top:clamp(4.5rem,10vh,7.5rem)}}
+
 /* Work */
 .work{padding:clamp(4rem,10vh,8rem) 0 clamp(8rem,18vh,13rem)}
 .work>h2,.exp h2,.back h2{font-size:clamp(2.75rem,6vw,6rem)}
@@ -349,7 +352,7 @@ footer button:hover{color:var(--paper)}
         var asp=cv.width/cv.height,small=hero.clientWidth<=820;
         gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
         gl.uniform1f(ut,clock);gl.uniform1f(ua,asp);gl.uniform3f(uL,now[0],now[1],.42);
-        if(small)gl.uniform3f(up,asp*.75,.5,.86);else gl.uniform3f(up,asp*.46,.5,1.2);
+        if(small)gl.uniform3f(up,asp*.75,.5,.86);else gl.uniform3f(up,asp*.46,.78,1.5);
         gl.drawElements(gl.TRIANGLES,ix.length,gl.UNSIGNED_SHORT,0);
       };
       new ResizeObserver(size).observe(hero);size();
